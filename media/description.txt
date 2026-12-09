@@ -1,0 +1,13 @@
+A tiny desk, a glowing CRT clock, and a window that follows your day.
+
+The window changes automatically with local time and current weather. Day, dusk, night, and rain previews are available. Current weather uses approximate phone location and Open-Meteo. Weather readings expire after 90 minutes, then the window follows time of day. Weather can be disabled.
+
+Choose your setup
+• Four clock colors
+• Watch-default, 12-hour, or 24-hour time
+• Date Off, YYYY-MM-DD, MM/DD/YYYY, or DD/MM/YYYY
+• Settings saved on the watch
+
+Made for Pebble Time 2 and Pebble Round 2. Configure it in the Pebble app.
+
+Original scene artwork. The preview GIF cycles settings faster than normal watch use.

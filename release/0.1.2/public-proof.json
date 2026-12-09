@@ -1,0 +1,32 @@
+{
+  "url": "https://apps.repebble.com/062c8f6eb79c4a3b86be8c96",
+  "downloads": [
+    "https://appstore-api.repebble.com/api/assets/pbw/062c8f6eb79c4a3b86be8c96/0.1.2/491c659e-5448-4095-a5a1-df6d2f02f122.pbw"
+  ],
+  "galleries": {
+    "chalk": [
+      "https://assets.repebble.com/screenshots/062c8f6eb79c4a3b86be8c96/chalk/60385a14-6430-414f-9cdb-882577cceb03.gif",
+      "https://assets.repebble.com/screenshots/062c8f6eb79c4a3b86be8c96/chalk/f4be7280-56a6-4566-9ebf-e9fec9cca168.gif",
+      "https://assets.repebble.com/screenshots/062c8f6eb79c4a3b86be8c96/chalk/3c1727ba-2ba9-4bff-b376-4cde177c64b4.gif",
+      "https://assets.repebble.com/screenshots/062c8f6eb79c4a3b86be8c96/chalk/f128114f-3cd8-4c67-9484-b35b3a4236c1.gif"
+    ],
+    "emery": [
+      "https://assets.repebble.com/screenshots/062c8f6eb79c4a3b86be8c96/emery/e6b8feee-7928-4f0a-bfde-faae0e8387ac.gif",
+      "https://assets.repebble.com/screenshots/062c8f6eb79c4a3b86be8c96/emery/e97c8cdb-f792-4f31-b11e-a50d67e485c5.gif",
+      "https://assets.repebble.com/screenshots/062c8f6eb79c4a3b86be8c96/emery/a5f59908-21c7-4e11-a75d-138fdc5d7148.gif",
+      "https://assets.repebble.com/screenshots/062c8f6eb79c4a3b86be8c96/emery/d6c13928-f015-402d-b24e-effc115af651.gif",
+      "https://assets.repebble.com/screenshots/062c8f6eb79c4a3b86be8c96/emery/21cadd91-2167-41a9-a1c1-c773cba72d68.gif"
+    ],
+    "gabbro": [
+      "https://assets.repebble.com/screenshots/062c8f6eb79c4a3b86be8c96/gabbro/4f4f2851-df28-4077-a2d2-7f9f1126c1ea.gif",
+      "https://assets.repebble.com/screenshots/062c8f6eb79c4a3b86be8c96/gabbro/5da99e5a-475c-4536-a6c5-0382f5a96b7a.gif",
+      "https://assets.repebble.com/screenshots/062c8f6eb79c4a3b86be8c96/gabbro/f61f5869-89da-41c4-bb30-8e6ff4187ef4.gif",
+      "https://assets.repebble.com/screenshots/062c8f6eb79c4a3b86be8c96/gabbro/9ccc67b9-a231-484b-8006-b16b8b79df21.gif",
+      "https://assets.repebble.com/screenshots/062c8f6eb79c4a3b86be8c96/gabbro/c6137c99-193f-4f58-b453-a2aa5246075b.gif"
+    ]
+  },
+  "download": "https://appstore-api.repebble.com/api/assets/pbw/062c8f6eb79c4a3b86be8c96/0.1.2/491c659e-5448-4095-a5a1-df6d2f02f122.pbw",
+  "sha256": "70fb0ff08e0f3f51ee5527c7ca9f41d0a14bdc1ae0c2388cc20ccb1dfc08ed97",
+  "native_pixels_exact": true,
+  "prior_leads_preserved": true
+}

@@ -1,0 +1,127 @@
+{
+  "app_id": "062c8f6eb79c4a3b86be8c96",
+  "version": "0.1.2",
+  "sha256": "70fb0ff08e0f3f51ee5527c7ca9f41d0a14bdc1ae0c2388cc20ccb1dfc08ed97",
+  "public_verified": true,
+  "response": {
+    "success": true,
+    "release": {
+      "id": "919f8e587f0443cea0e07dcb",
+      "app_id": "062c8f6eb79c4a3b86be8c96",
+      "has_pbw": true,
+      "capabilities": [
+        "location",
+        "configurable"
+      ],
+      "js_md5": null,
+      "published_date": "2026-11-22T19:58:01.7",
+      "release_notes": "Adds native support for original Pebble Time Round.",
+      "version": "0.1.2",
+      "compatibility": [
+        "emery",
+        "gabbro",
+        "chalk"
+      ],
+      "is_published": true,
+      "pbw_url": "/api/assets/pbw/062c8f6eb79c4a3b86be8c96/0.1.2/491c659e-5448-4095-a5a1-df6d2f02f122.pbw",
+      "pbw_size": 699286,
+      "created_at": "2026-11-22T19:58:01.7",
+      "settings_page_url": null,
+      "settings_page_final_url": null,
+      "settings_page_http_status": null,
+      "settings_page_check_status": null,
+      "settings_page_last_error": null,
+      "settings_page_checked_at": null,
+      "companion_ios_url": null,
+      "companion_ios_final_url": null,
+      "companion_ios_http_status": null,
+      "companion_ios_check_status": null,
+      "companion_ios_last_error": null,
+      "companion_ios_checked_at": null,
+      "companion_android_url": null,
+      "companion_android_final_url": null,
+      "companion_android_http_status": null,
+      "companion_android_check_status": null,
+      "companion_android_last_error": null,
+      "companion_android_checked_at": null,
+      "appinfo_json": {
+        "name": "after-hours-watch",
+        "uuid": "aa17fa15-c8b5-4064-b3b2-fa1d59463c01",
+        "appKeys": {
+          "Palette": 10002,
+          "SceneMode": 10003,
+          "WeatherAt": 10005,
+          "DateFormat": 10001,
+          "TimeFormat": 10000,
+          "CurrentKind": 10006,
+          "WeatherEnabled": 10004,
+          "WeatherRequest": 10007
+        },
+        "longName": "After Hours",
+        "watchapp": {
+          "watchface": true
+        },
+        "resources": {
+          "media": [
+            {
+              "file": "images/scene.png",
+              "name": "SCENE",
+              "type": "bitmap"
+            }
+          ]
+        },
+        "shortName": "After Hours",
+        "sdkVersion": "3",
+        "companyName": "Daniel Bally",
+        "displayName": "After Hours",
+        "messageKeys": {
+          "Palette": 10002,
+          "SceneMode": 10003,
+          "WeatherAt": 10005,
+          "DateFormat": 10001,
+          "TimeFormat": 10000,
+          "CurrentKind": 10006,
+          "WeatherEnabled": 10004,
+          "WeatherRequest": 10007
+        },
+        "capabilities": [
+          "location",
+          "configurable"
+        ],
+        "versionLabel": "0.1.2",
+        "enableMultiJS": true,
+        "targetPlatforms": [
+          "emery",
+          "gabbro",
+          "chalk"
+        ]
+      }
+    },
+    "message": "Release created successfully",
+    "screenshotResults": {
+      "uploaded": [
+        {
+          "platform": "chalk",
+          "filename": "chalk_01_after-hours-watch-chalk-day-0.gif",
+          "url": "/api/assets/screenshots/062c8f6eb79c4a3b86be8c96/chalk/60385a14-6430-414f-9cdb-882577cceb03.gif"
+        },
+        {
+          "platform": "chalk",
+          "filename": "chalk_02_after-hours-watch-chalk-dusk-0.gif",
+          "url": "/api/assets/screenshots/062c8f6eb79c4a3b86be8c96/chalk/f4be7280-56a6-4566-9ebf-e9fec9cca168.gif"
+        },
+        {
+          "platform": "chalk",
+          "filename": "chalk_03_after-hours-watch-chalk-rain-0.gif",
+          "url": "/api/assets/screenshots/062c8f6eb79c4a3b86be8c96/chalk/3c1727ba-2ba9-4bff-b376-4cde177c64b4.gif"
+        },
+        {
+          "platform": "chalk",
+          "filename": "chalk_04_after-hours-watch-chalk-night-0-24h.gif",
+          "url": "/api/assets/screenshots/062c8f6eb79c4a3b86be8c96/chalk/f128114f-3cd8-4c67-9484-b35b3a4236c1.gif"
+        }
+      ],
+      "failed": []
+    }
+  }
+}

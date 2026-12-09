@@ -1,0 +1,92 @@
+[
+  {
+    "name": "emery_01_scenes-colors.gif",
+    "size": [
+      200,
+      228
+    ],
+    "frames": 8,
+    "sha256": "cbe46079de96f0f5a2fb09bd05566445363c39060ea47c063cecbd3cd04cd096"
+  },
+  {
+    "name": "emery_02_day.gif",
+    "size": [
+      200,
+      228
+    ],
+    "frames": 1,
+    "sha256": "a15c5b0c459f480e98ba90915d01b8ac04d94e243e7d4cb28dd7afec4a00089f"
+  },
+  {
+    "name": "emery_03_dusk.gif",
+    "size": [
+      200,
+      228
+    ],
+    "frames": 1,
+    "sha256": "7b994aa6b46f65fbc3224e3c0da13ab43bc910d24695f5da2112d40923703d81"
+  },
+  {
+    "name": "emery_04_night.gif",
+    "size": [
+      200,
+      228
+    ],
+    "frames": 1,
+    "sha256": "7cc8908abffd316cf7d0d65fc17829a20f991af67b318310025693c6c8742b15"
+  },
+  {
+    "name": "emery_05_rain.gif",
+    "size": [
+      200,
+      228
+    ],
+    "frames": 1,
+    "sha256": "cf8c5ab51f27c822d6b1870c2f9f4f1fc4d4a588670bb10025b60e94a8421432"
+  },
+  {
+    "name": "gabbro_01_scenes-colors.gif",
+    "size": [
+      260,
+      260
+    ],
+    "frames": 8,
+    "sha256": "9d8305f313528c2cbed769acfdd8903edfbf3bee636caa01d00989007d3e0f8d"
+  },
+  {
+    "name": "gabbro_02_day.gif",
+    "size": [
+      260,
+      260
+    ],
+    "frames": 1,
+    "sha256": "1a6c50d08e45c6df020776e583dd3b34ccf760d96ebcb1be157400ca0c971166"
+  },
+  {
+    "name": "gabbro_03_dusk.gif",
+    "size": [
+      260,
+      260
+    ],
+    "frames": 1,
+    "sha256": "4bdeef3c3a1cede30969cad7a74f11b8ff6bd0672a653bd8fd9e89ac813e95b9"
+  },
+  {
+    "name": "gabbro_04_night.gif",
+    "size": [
+      260,
+      260
+    ],
+    "frames": 1,
+    "sha256": "b734e5ef39b522e17b5a2fd8e13406af2319a801e3fbd5776b67739c5b86095e"
+  },
+  {
+    "name": "gabbro_05_rain.gif",
+    "size": [
+      260,
+      260
+    ],
+    "frames": 1,
+    "sha256": "c81f37a1dd9a87b4e5ac7b3168c6b08b38040f6e67bedd62057a0dc1b9ade952"
+  }
+]

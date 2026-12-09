@@ -1,0 +1,129 @@
+{
+  "app_id": "062c8f6eb79c4a3b86be8c96",
+  "version": "0.1.3",
+  "sha256": "aead81c23c175d1537008b4ec6e5cefd6fdd148423793f77242d62c4b090c736",
+  "public_verified": true,
+  "response": {
+    "success": true,
+    "release": {
+      "id": "60ddbc1eb5464a9bb190705d",
+      "app_id": "062c8f6eb79c4a3b86be8c96",
+      "has_pbw": true,
+      "capabilities": [
+        "location",
+        "configurable"
+      ],
+      "js_md5": null,
+      "published_date": "2026-11-22T22:56:34.969",
+      "release_notes": "Adds native support for Pebble Time and Time Steel.",
+      "version": "0.1.3",
+      "compatibility": [
+        "emery",
+        "gabbro",
+        "chalk",
+        "basalt"
+      ],
+      "is_published": true,
+      "pbw_url": "/api/assets/pbw/062c8f6eb79c4a3b86be8c96/0.1.3/da8609fd-dac2-4823-b821-f3fa7a9a778c.pbw",
+      "pbw_size": 712491,
+      "created_at": "2026-11-22T22:56:34.969",
+      "settings_page_url": null,
+      "settings_page_final_url": null,
+      "settings_page_http_status": null,
+      "settings_page_check_status": null,
+      "settings_page_last_error": null,
+      "settings_page_checked_at": null,
+      "companion_ios_url": null,
+      "companion_ios_final_url": null,
+      "companion_ios_http_status": null,
+      "companion_ios_check_status": null,
+      "companion_ios_last_error": null,
+      "companion_ios_checked_at": null,
+      "companion_android_url": null,
+      "companion_android_final_url": null,
+      "companion_android_http_status": null,
+      "companion_android_check_status": null,
+      "companion_android_last_error": null,
+      "companion_android_checked_at": null,
+      "appinfo_json": {
+        "name": "after-hours-watch",
+        "uuid": "aa17fa15-c8b5-4064-b3b2-fa1d59463c01",
+        "appKeys": {
+          "Palette": 10002,
+          "SceneMode": 10003,
+          "WeatherAt": 10005,
+          "DateFormat": 10001,
+          "TimeFormat": 10000,
+          "CurrentKind": 10006,
+          "WeatherEnabled": 10004,
+          "WeatherRequest": 10007
+        },
+        "longName": "After Hours",
+        "watchapp": {
+          "watchface": true
+        },
+        "resources": {
+          "media": [
+            {
+              "file": "images/scene.png",
+              "name": "SCENE",
+              "type": "bitmap"
+            }
+          ]
+        },
+        "shortName": "After Hours",
+        "sdkVersion": "3",
+        "companyName": "Daniel Bally",
+        "displayName": "After Hours",
+        "messageKeys": {
+          "Palette": 10002,
+          "SceneMode": 10003,
+          "WeatherAt": 10005,
+          "DateFormat": 10001,
+          "TimeFormat": 10000,
+          "CurrentKind": 10006,
+          "WeatherEnabled": 10004,
+          "WeatherRequest": 10007
+        },
+        "capabilities": [
+          "location",
+          "configurable"
+        ],
+        "versionLabel": "0.1.3",
+        "enableMultiJS": true,
+        "targetPlatforms": [
+          "emery",
+          "gabbro",
+          "chalk",
+          "basalt"
+        ]
+      }
+    },
+    "message": "Release created successfully",
+    "screenshotResults": {
+      "uploaded": [
+        {
+          "platform": "basalt",
+          "filename": "basalt_01_after-hours-watch-basalt-production-0.gif",
+          "url": "/api/assets/screenshots/062c8f6eb79c4a3b86be8c96/basalt/022f2447-1682-47c5-8bf4-8efcf9a4d4f2.gif"
+        },
+        {
+          "platform": "basalt",
+          "filename": "basalt_02_after-hours-watch-basalt-production-1.gif",
+          "url": "/api/assets/screenshots/062c8f6eb79c4a3b86be8c96/basalt/386d7a10-0a9a-4ba2-90c1-cb66dc8c3515.gif"
+        },
+        {
+          "platform": "basalt",
+          "filename": "basalt_03_after-hours-watch-basalt-production-2.gif",
+          "url": "/api/assets/screenshots/062c8f6eb79c4a3b86be8c96/basalt/2915b640-9f51-4ec1-a5f4-367719dd8150.gif"
+        },
+        {
+          "platform": "basalt",
+          "filename": "basalt_04_after-hours-watch-basalt-production-3.gif",
+          "url": "/api/assets/screenshots/062c8f6eb79c4a3b86be8c96/basalt/465b679b-f757-4071-90b5-5723a09bf032.gif"
+        }
+      ],
+      "failed": []
+    }
+  }
+}
